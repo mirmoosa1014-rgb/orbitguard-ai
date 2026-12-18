@@ -9,7 +9,6 @@
 [![TypeScript 5.9](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![3D Orbital Theater](https://img.shields.io/badge/3D-Orbital%20Theater-FF2E93?style=for-the-badge&logo=three.js&logoColor=white)](#explore-the-workbench)
 [![Style Library: Blueprint](https://img.shields.io/badge/Motion%20Style-Blueprint-0B2545?style=for-the-badge&logo=materialdesign&logoColor=white)](https://github.com/TheRollerBlader/motion-graphic-style-library)
-[![License: MIT](https://img.shields.io/badge/License-MIT-00C853?style=for-the-badge)](LICENSE)
 
 </div>
 
