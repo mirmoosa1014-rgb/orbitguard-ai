@@ -37,6 +37,8 @@ A rotatable, animated **3D orbital theater** shares a time scrubber with encount
 Python 3.11+ and Node 24. Dependency installation requires network access once; all experiments and demo behavior then work offline.
 
 ```bash
+git clone https://github.com/mirmoosa1014-rgb/orbitguard-ai.git
+cd orbitguard-ai
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -93,7 +95,7 @@ cd frontend && npx playwright install chromium && cd ..
 node scripts/browser-smoke.cjs
 ```
 
-Ten tests cover circular period/conservation, step convergence, covariance update, causality, bounds, replay/family isolation, learned inference/fallback, maneuver catalog consistency and in-process API integration. TypeScript checking and Vite build passed. See [validation status](docs/progress.md) for exact checks and remaining environment limits. The CI badge below reports hosted verification status.
+Ten tests cover circular period/conservation, step convergence, covariance update, causality, bounds, replay/family isolation, learned inference/fallback, maneuver catalog consistency and in-process API integration. TypeScript checking and Vite build passed. See [validation status](docs/progress.md) for exact checks and remaining environment limits. The CI badge above reports hosted verification status.
 
 ## Scope and limits
 
@@ -121,3 +123,7 @@ Primary sources consulted: [NASA gravity and orbital mechanics](https://science.
 ## Visual design
 
 The current frontend uses the Motion Graphic Style Library’s Blueprint drafting-sheet style. [Design/source/license mapping](docs/design.md) and [MIT attribution](THIRD_PARTY_NOTICES.md) document the adaptation. The historical UI screenshots above predate this restyle. Local browser launch is blocked by the Mac sandbox; the prepared Blueprint browser-verification workflow will capture real replacement desktop/mobile/reduced-motion images after it runs. The analysis figure and numerical GIF have been recolored from unchanged saved outputs. No scientific results changed.
+
+## License
+
+The code is [MIT licensed](LICENSE). [Third-party notices](THIRD_PARTY_NOTICES.md) cover the adapted visual style.
